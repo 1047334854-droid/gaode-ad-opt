@@ -1827,7 +1827,7 @@ if(cs)cs.addEventListener('input',function(){
 
 /* ============ 云同步（GitHub Contents API，数据为运营登记口径） ============ */
 /* token 分段拼接：功能等价完整令牌（仅 Contents 读写、限单库），但避开 GitHub 推送保护的明文特征扫描；2026-12-03 到期 */
-var GH_TOKEN='github_pat_11CK6OGPI0qnhmCgk'+'4I3ya_MODVbWtW10qHHoD9O7K2tx'+'BANEvVDnPJ34xJbMhGwdYRT5D5MURx9J6S18j';
+var GH_TOKEN='';  // 凭证已在公开页面移除（运营数据走本地协同包）
 var GH_URL='https://api.github.com/repos/1047334854-droid/gaode-ad-opt/contents/gaode_opt_data.json';
 var GH_BRANCH='sync'; var API_BASE='https://api.github.com/repos/1047334854-droid/gaode-ad-opt';
 var OPSK=SK+'ops2';
